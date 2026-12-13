@@ -11,14 +11,14 @@
       "alt": "Factory Sim Building Management Package: the Fuuz package for the Building management system (Modbus TCP + OPC UA) simulator"
     },
     "description": [
-      "Part 2 of 2. This Fuuz package connects your tenant to the Building management system (Modbus TCP + OPC UA) simulator, which is Part 1 (the Factory Sim Building Management listing) and runs in Docker on your own computer. It adds 1 device, 11 device subscriptions, 4 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
+      "Part 2 of 2. This Fuuz package connects your tenant to the Building management system (Modbus TCP + OPC UA) simulator, which is Part 1 (the Factory Sim Building Management listing) and runs in Docker on your own computer. It adds 1 device, 5 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
       "The simulator: a two-floor office and light-assembly building: air handlers, zones, plant, lighting, meters (Modbus TCP + OPC UA). Use it for building and facilities data next to production.",
       "Order of install: the Factory Simulation Suite once (installer, launch panel, gateway), then the simulator from the launch panel, pair the gateway with your tenant once, then this package into the same tenant."
     ],
     "highlights": [
       {
         "title": "Ready-made devices on sims-gateway",
-        "body": "1 device, 11 device subscriptions, 4 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
+        "body": "1 device, 5 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
       },
       {
         "title": "A live dashboard",
@@ -64,7 +64,7 @@
         "image": ""
       },
       {
-        "text": "Install this package (Plant Sim Building Management@1.0.1.fuuz) into the same tenant.",
+        "text": "Install this package (Plant Sim Building Management@1.0.2.fuuz) into the same tenant.",
         "image": ""
       },
       {
