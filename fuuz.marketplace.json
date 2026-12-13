@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "factory-pkg-building-management",
+  "name": "Factory Sim Building Management Package",
+  "type": "app",
+  "tagline": "Part 2: devices, flows and a live dashboard in Fuuz for the Building management system (Modbus TCP + OPC UA) simulator (Part 1) of the Factory Simulation Suite.",
+  "categories": [
+    "Manufacturing"
+  ],
+  "hosting": {
+    "cloud": {
+      "supported": true,
+      "minVersion": "2026.12.0",
+      "notes": "Needs Part 1, the Factory Sim Building Management simulator, and the suite's gateway paired as sims-gateway"
+    },
+    "onprem": {
+      "supported": true,
+      "minVersion": "2026.12.0",
+      "notes": "Needs Part 1, the Factory Sim Building Management simulator, and the suite's gateway paired as sims-gateway"
+    },
+    "edge": {
+      "supported": false,
+      "minVersion": "",
+      "notes": ""
+    }
+  },
+  "package": {
+    "path": "Plant Sim Building Management@1.0.1.fuuz"
+  },
+  "dependsOn": []
+}
