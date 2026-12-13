@@ -5,7 +5,7 @@ simulator (`bms-building`), which is [Part 1, Factory Sim Building Management](h
 
 A two-floor office and light-assembly building: air handlers, zones, plant, lighting, meters (Modbus TCP + OPC UA). Building and facilities data next to production.
 
-The package adds 1 device, 11 device subscriptions, 4 data flows and 1 screen to your tenant, bound to the device gateway the
+The package adds 1 device, 5 data flows and 1 screen to your tenant, bound to the device gateway the
 [Factory Simulation Suite](https://marketplace.fuuz.com/apps/factory-simulation-suite) installs and pairs as `sims-gateway`.
 
 ## Install
@@ -17,7 +17,7 @@ The package adds 1 device, 11 device subscriptions, 4 data flows and 1 screen to
 3. Pair the gateway once: open http://localhost:5990, sign in with your Fuuz email, password and domain, pick your
    tenant, keep the suggested gateway user email and click **Create/Log in user**. It pairs as `sims-gateway`.
 4. Install this package into the same tenant from the Fuuz Marketplace, or import
-   [Plant Sim Building Management@1.0.1.fuuz](Plant%20Sim%20Building%20Management@1.0.1.fuuz) from this repo.
+   [Plant Sim Building Management@1.0.2.fuuz](Plant%20Sim%20Building%20Management@1.0.2.fuuz) from this repo.
 5. Give yourself the **Plant Simulators** role, then open **Building Management Dashboard**. The simulator's own page (from the launch panel) walks
    through the same steps under **Connect to Fuuz**.
 
@@ -26,9 +26,8 @@ The package adds 1 device, 11 device subscriptions, 4 data flows and 1 screen to
 - Devices: simsBmsModbus
 - Screens: Plant Sim Building Management Dashboard
 - Routes: Building Management Dashboard
-- Data flows: simsDeviceDashboard, simsNativeSeed, simsBmsModbusLive, simsBmsSiteContext
+- Data flows: simsDeviceDashboard, simsNativeSeed, simsBmsModbusLive, simsBmsSiteContext, simsBmsSubscriptions
 - Roles: Plant Simulators
-- Device subscriptions: 11
 
-Version 1.0.1. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
+Version 1.0.2. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
 and training, not for production use.
